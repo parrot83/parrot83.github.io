@@ -5,3 +5,7 @@ Keep Naver HTML verification file and meta tag. Root homepage shares project CSS
 ## v1.8
 
 Root navigation now includes salary calculator. Shared analytics/CSS v1.8; existing consent and cookie prefix preserved. Sitemap index unchanged, automatically references the project sitemap with new URL. Naver verification retained.
+
+## v1.9
+
+Root navigation includes national scholarship calculator. Shared analytics/CSS v1.9; consent and cookie prefix unchanged. Sitemap index and Naver ownership verification preserved.
